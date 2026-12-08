@@ -1,3 +1,6 @@
 /target
 .env
 *.keypair.json
+*.bak*
+*.save
+*.cur_backup
